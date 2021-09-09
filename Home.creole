@@ -1,0 +1,83 @@
+**Token Economia: Como a  Web3 está a reinventar a Internet**
+
+* Traduzido de “Token Economy: How the Web3 reinvents the Internet”, Segunda Edição, Junho 2020. A primeira edição foi publicada pela BlokchcianHub Berlin em Junho de 2019 sob o título "Token Economy: How Blockchain & Smart contracts revolutionize the Economy" e teve duas edições alteradas.
+
+* Licença: Copyleft 2020, Shermin Voshmgir: Creative Commons – CC BY-NC-SA (https://creativecommons.org/licenses/by-nc-sa/4.0/) Esta licença permite aos re-utilizadores distribuir, remixar, adaptar e construir sobre o material em qualquer meio ou formato apenas para fins não comerciais, e apenas enquanto a atribuição for dada ao seu criador. Se remixar, adaptar, ou construir sobre o material, **deve licenciar o material modificado em termos idênticos**. 
+
+* **Para permissões comerciais**, contactar: hello@token.kitchen
+----
+**Tabela de Conteúdos**
+
+*[[Impressão]]
+
+*[[Acerca da Autora]]
+
+*[[Sobre os Tradutores]]
+
+*[[Acerca do Livro]]
+
+*[[Nota de Tradução para Português (Europeu)]]
+
+*[[Como ler este livro]]
+
+*[[Agradecimentos]]
+
+*[[Tabelas e Figuras]]
+
+*[[Introdução]]
+
+**[[Parte 1: Fundamentos Básicos da Web3]]**
+
+*[[Redes Tokenizadas: Web3, a Web de Estado]]
+
+*[[Mantendo o registo dos Tokens: Bitcoin, Blockchain e outras ledgers distribuídas]]
+
+*[[Segurança dos Tokens: Criptografia]]
+
+*[[Quem Controla  os Tokens? Sistemas de Identidade Centradas no Utilizador]]
+
+**[[Parte 2: Aplicações Web3]]
+
+*[[Contractos Inteligentes]]**
+
+*[[Economia Institucional de Redes Web3 e Outras DAOs]]
+
+*[[Governança de Redes Web3 e Outras DAOs]]
+
+*[[Tokens]]
+
+**[[Parte 3: Token Economia & Finanças Descentralizadas]]**
+
+*[[O Futuro do Dinheiro & Finanças Descentralizadas (DeFi)]]
+
+*[[Tokens Estáveis]]
+
+*[[Tokens de Privacidade]]
+
+*[[Comércio de Tokens, Swaps Atómicos & DEX]]
+
+*[[Tokens de Financiamento - Sistemas de Crédito Descentralizados]]
+
+*[[Vendas de Tokens: ICOs, ITOs, IEOs, STOs]]
+
+**[[Parte 4: Casos de Uso de Token]]**
+
+*[[Activos Tokenizados & Propriedade Fraccionária]]
+
+*[[Tokens Orientados a um Propósito]]
+
+*[[Steemit, Hive & Reddit: Redes Sociais Tokenizadas]]
+
+*[[Basic Attention Token: Publicidade Reinventada]]
+
+*[[Token Curated Registries - A Nova Busca?]]
+
+*[[Como Desenhar um Sistema Token]]
+
+**[[Anexo]]**
+
+*[[Origens da Bitcoin & da Web3]]
+
+*[[Soluções de Escalabilidade]]
+
+*[[Libra & Celo]]
