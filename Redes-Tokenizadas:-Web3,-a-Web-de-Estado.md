@@ -107,8 +107,6 @@ Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele u
 
 ### Notas de rodapé
 
-[^1]:
-    _  Note que termos semelhantes, como o Web 3.0, são usados em outros domínios, fazendo muitas das vezes referência a uma Web mais inteligente ou Web Semântica, incluindo “machine learning” e Inteligência Artificial, focando na convergência de várias tecnologias-chave emergentes. No contexto do blockchain, o termo é usado por muitos para se referir a uma Internet mais descentralizada e é geralmente referido como Web3 (Não Web 3.0)._
+[^1]: Note que termos semelhantes, como o Web 3.0, são usados em outros domínios, fazendo muitas das vezes referência a uma Web mais inteligente ou Web Semântica, incluindo “machine learning” e Inteligência Artificial, focando na convergência de várias tecnologias-chave emergentes. No contexto do blockchain, o termo é usado por muitos para se referir a uma Internet mais descentralizada e é geralmente referido como Web3 (Não Web 3.0).
 
-[^2]:
-    _ “Privacy by Design” refere-se a “data protection through technology design.” ([https://gdpr-info.eu/issues/privacy-by-design](https://gdpr-info.eu/issues/privacy-by-design/))_
+[^2]: “Privacy by Design” refere-se a “data protection through technology design.” ([https://gdpr-info.eu/issues/privacy-by-design](https://gdpr-info.eu/issues/privacy-by-design/))
