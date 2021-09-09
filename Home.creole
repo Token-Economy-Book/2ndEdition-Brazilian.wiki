@@ -34,7 +34,7 @@
 
 *[[Segurança dos Tokens: Criptografia]]
 
-*[[Quem Controla  os Tokens? Sistemas de Identidade Centradas no Utilizador]]
+*[[Quem controla os Tokens? Sistemas de Identidade Centrados no Utilizador]]
 
 **[[Parte 2: Aplicações Web3]]
 
