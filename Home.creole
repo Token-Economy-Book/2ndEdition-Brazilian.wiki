@@ -62,7 +62,7 @@
 
 **[[Parte 4: Casos de Uso de Token]]**
 
-*[[Activos Tokenizados & Propriedade Fraccionária]]
+*[[Ativos Tokenizados e Propriedades Fracionárias]]
 
 *[[Tokens Orientados a um Propósito]]
 
