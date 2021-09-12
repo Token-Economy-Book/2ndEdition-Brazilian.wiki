@@ -50,11 +50,11 @@
 
 *[[O Futuro do Dinheiro & Finanças Descentralizadas (DeFi)]]
 
-*[[Tokens Estáveis]]
+*[[Tokens Estáveis (Stable Tokens)]]
 
 *[[Tokens de Privacidade]]
 
-*[[Comércio de Tokens, Swaps Atómicos & DEX]]
+*[[Comércio de Tokens, “Atomic Swaps” & DEXes]]
 
 *[[Tokens de Financiamento - Sistemas de Crédito Descentralizados]]
 
