@@ -1,5 +1,4 @@
-As primeiras redes blockchain fornecem um elevado nível de transparência, o que torna o histórico do token visível para qualquer pessoa. Isto compromete a privacidade dos detentores de tokens e também torna o token menos fungível. Os sistemas alternativos de tokens têm, por conseguinte, o objetivo de criar protocolos mais preservadores da privacidade. \
-~_
+> _**As primeiras redes blockchain fornecem um elevado nível de transparência, o que torna o histórico do token visível para qualquer pessoa. Isto compromete a privacidade dos detentores de tokens e também torna o token menos fungível. Os sistemas alternativos de tokens têm, por conseguinte, o objetivo de criar protocolos mais preservadores da privacidade.**_ 
 
 Aviso: A maioria dos exemplos de tokens de privacidade mencionados abaixo está sujeita a frequentes alterações de protocolo. Certos detalhes mencionados no capítulo seguinte podem, portanto, estar desatualizados no momento da leitura deste capítulo. O conteúdo deste capítulo, no entanto, é estruturado de forma a pintar o grande quadro do desenho de tokens de privacidade, independentemente de futuras mudanças de protocolo.
 
