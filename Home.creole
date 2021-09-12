@@ -58,7 +58,7 @@
 
 *[[Tokens de Financiamento - Sistemas de Crédito Descentralizados]]
 
-*[[Vendas de Tokens: ICOs, ITOs, IEOs, STOs]]
+*[[Vendas de Tokens (Token Sales): ICOs, ITOs, IEOs, STOs]]
 
 **[[Parte 4: Casos de Uso de Token]]**
 
