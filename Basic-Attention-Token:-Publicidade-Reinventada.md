@@ -46,6 +46,8 @@ No entanto, os anunciantes podem ser o maior fator de estrangulamento para a ado
 
 A longo prazo, é provável que o ecossistema BAT ou um token de atenção semelhante se torne um método de micro-pagamentos nas redes sociais, não só para pagamentos de publicidade, mas também para recompensar a criação e curadoria de conteúdos. Além do BAT, outros projetos estão desenvolvendo soluções similares, como o AdEx, um projeto que se concentra em anúncios de vídeo.
 
+***
+
 
 ### Resumo do Capítulo
 
