@@ -1,4 +1,4 @@
-> _**As redes Blockchain e sistemas de ledgers distribuídos similares utilizam criptografia de chave pública para a identificação de todos os atores da rede. Estes sistemas de identidade, no entanto, são insuficientes para o conjunto de possíveis aplicações Web3. Os Identificadores Descentralizados (DIDs) em combinação com as ledgers distribuídas podem fornecer soluções de identidade "centradas no utilizador" adequadas para a Web3, permitindo mais privacidade e controlo sobre os seus ativos digitais e pegada digital do que as soluções "centradas no servidor" utilizadas na Web2. **_ 
+> _**As redes Blockchain e sistemas de ledgers distribuídos similares utilizam criptografia de chave pública para a identificação de todos os atores da rede. Estes sistemas de identidade, no entanto, são insuficientes para o conjunto de possíveis aplicações Web3. Os Identificadores Descentralizados (DIDs) em combinação com as ledgers distribuídas podem fornecer soluções de identidade "centradas no utilizador" adequadas para a Web3, permitindo mais privacidade e controlo sobre os seus ativos digitais e pegada digital do que as soluções "centradas no servidor" utilizadas na Web2.**_ 
 
 Aviso: A intenção deste capítulo é dar uma visão geral e lançar uma luz sobre a urgência e a importância de soluções adequadas de identidade digital como um elemento fundamental para a Web3. No entanto, o tema das identidades digitais é muito mais complexo do que o delineado neste capítulo e não irá ser discutido em detalhe, pois isso estaria para além do âmbito deste livro.
 
@@ -53,7 +53,9 @@ No seu manifesto, Allen esboçou o delicado equilíbrio entre o direito à priva
 Os princípios acima mencionados foram incorporados numa série de iniciativas e grupos de trabalho centrados no utilizador ao longo dos anos, tais como "_Social Linked Data_", "_Rebooting the Web of Trust_", "_WebIDs_" e, mais recentemente, o "_W3C Working Group on Decentralized Identifiers (DIDs)_". O objetivo de todas essas iniciativas tem sido fornecer padrões abertos internacionais que dissociam o processo de emissão e alegação de uma credencial, da verificação dessas alegações sobre um conjunto de atores, o que faz eliminar muitas das questões que a solução centrada no servidor enfrenta. 
 
 
-![alt_text](images/image1.png "image_tooltip")
+***
+![History of Identities](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/30_HistoryOfIdentities%20(PT).png) 
+***
 
 
 ## Identidades Centradas no Utilizador através de DIDs
@@ -72,7 +74,9 @@ A carteira é o equivalente digital a uma carteira física que, além de armazen
 
 **Os <span style="text-decoration:underline;">verificadores de identidade</span>** são terceiros que prestam serviços através da verificação de certos atributos relacionados com a identidade. Por exemplo, se houver um limite de idade para comprar álcool, ou para ver um filme, o verificador de identidade (a loja ou o cinema) pode validar a assinatura do governo que emitiu e atestou essa credencial. Mais, uma loja de bebidas apenas precisa validar a idade, sem ter que saber exactamente a mesma ou outros dados desnecessários para o efeito sobre o comprador, tal como onde mora ou onde nasceu.
 
-![alt_text](images/image2.png "image_tooltip")
+***
+![User-Centric Identities](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/29_UserCentricIdentities%20(PT).png) 
+***
 
 As credenciais são assinadas pelos seus emissores utilizando criptografia de chave pública. Uma vez assinadas por um emissor, as credenciais podem ser geridas pelo proprietário da identidade para fazer alegações, simplesmente usando a sua carteira. Os proprietários da identidade usam a carteira para divulgar quais os dados que  querem compartilhar com o mundo exterior. Eles decidem e controlam não só com quem querem compartilhar os seus dados, mas também quando compartilhar esses dados. Para fazer isso, eles precisam atestar à rede o seu consentimento para compartilhar dados selecionados com instituições autorizadas.
 
