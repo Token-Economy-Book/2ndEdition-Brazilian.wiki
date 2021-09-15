@@ -1,6 +1,5 @@
-**_Se assumirmos que a WWW revolucionou a informação, e que a Web2 revolucionou as interações, a Web3 tem o potencial de revolucionar os acordos e as trocas de valor. A Web3 altera as estruturas de dados na infraestrutura da Internet, introduzindo uma camada de Estado universal, muitas vezes, incentivando os atores de rede com um token. A espinha dorsal desta Web3 é representada por uma série de redes blockchain ou ledgers distribuídas similares._**
+> **_Se assumirmos que a WWW revolucionou a informação, e que a Web2 revolucionou as interações, a Web3 tem o potencial de revolucionar os acordos e as trocas de valor. A Web3 altera as estruturas de dados na infraestrutura da Internet, introduzindo uma camada de Estado universal, muitas vezes, incentivando os atores de rede com um token. A espinha dorsal desta Web3 é representada por uma série de redes blockchain ou ledgers distribuídas similares._**
 
-~
 
 A Internet que temos hoje está avariada. Não controlamos os nossos dados, nem temos uma camada nativa de compensação de valores. Trinta anos após a adopção em massa da Internet, as nossas arquiteturas de dados ainda são baseadas no conceito do computador autónomo, onde os dados são armazenados e geridos centralmente num servidor e enviados ou recuperados por um cliente. Cada vez que interagimos através da Internet, cópias dos nossos dados são enviados para o servidor de um fornecedor de serviços, e cada vez que isso acontece, perdemos o controlo sobre os nossos dados. Como resultado, e mesmo que vivamos num mundo cada vez mais conectado, os nossos dados são armazenados essencialmente de forma centralizada: em servidores locais ou remotos, nos nossos computadores pessoais, dispositivos móveis, flash drives, e cada vez mais também em nossos relógios, carros, TVs, ou frigoríficos. Isto levanta questões de confiança. Posso confiar nas pessoas e instituições que armazenam e gerem os meus dados contra qualquer forma de corrupção - interna ou externamente -, de propósito ou por acidente? Estruturas centralizadas de dados não só levantam questões de segurança, privacidade e controlo de dados pessoais, mas também produzem muitas ineficiências ao longo da cadeia de fornecimento de bens e serviços.
 
@@ -13,10 +12,11 @@ Neste contexto, as redes blockchain parecem ser uma força motriz da próxima ge
 Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de back-end. A Web3 reinventa como a Internet é conectada na infraestrutura, combinando as funções de sistema da Internet com as funções de sistema dos computadores. No entanto, nada vai mudar no front-end da Internet para o utilizador comum. A Web3 representa um conjunto de protocolos, com os livros-razão distribuídos como sua espinha dorsal. A informação é gerida de forma colaborativa por uma rede P2P de computadores. As regras de gestão são formalizadas no protocolo e garantidas por maioria de consenso de todos os participantes da rede, que são incentivados com um token de rede em prol de suas atividades. O protocolo formaliza as regras de governança da rede e garante que as pessoas que não se conhecem ou confiam umas nas outras alcancem e estabeleçam acordos através da Web. O tentar manipular dados num servidor centralizado assemelha-se a invadir uma casa, onde a segurança é fornecida por uma vedação e um sistema de alarme, tarefa que mais fácil do que dificilmente pode ser alcançada; a Web3 é projetada de tal maneira que seria necessário invadir várias casas ao redor do planeta simultaneamente, cada uma com sua própria vedação e sistema de alarme. Isto pode ser possível – pelo menos em teoria -, mas proibitivamente caro.
 
 
-![alt_text](images/image1.png "image_tooltip")
-
-
-![alt_text](images/image2.png "image_tooltip")
+***
+![History of the Web](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/13_HistroyOfWeb%20(PT).png) 
+***
+![Centralized vs. Distributed](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed%20(PT).png)
+***
 
 
 
@@ -46,7 +46,11 @@ Uma das questões de pesquisa aplicada mais prementes ao desenvolver tecnologias
 Pese embora as arquiteturas descentralizadas serem mais resistentes do que seus antecessores centralizados (Web2), elas também são mais lentas. Velocidade, desempenho e usabilidade são pontos de estrangulamento na Web3 que muito provavelmente serão resolvidos ao longo do tempo, logo que os componentes principais da Web3 estejam em pleno funcionamento (leia mais: anexo - escalabilidade). É provável que o futuro da Internet seja mais descentralizado, mas isso não significa que nos vamos livrar completamente dos sistemas centralizados. Os sistemas centralizados têm vantagens e provavelmente prevalecerão, pelo menos para casos de uso específicos.
 
 
-![alt_text](images/image3.png "image_tooltip")
+***
+
+![Web2 vs Web3](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/15_Web2vsWeb3%20(PT)-.png)
+
+***
 
 
 ## Aplicações Descentralizadas na Web3
@@ -59,6 +63,8 @@ Aplicações descentralizadas não se aparentam diferentes dos sites atuais ou a
 
 Para o utilizador comum, as aplicações descentralizadas precisam ser vistas e sentidas da mesma forma que as aplicações existentes, o que significa que elas precisam ser tão fáceis e intuitivas de usar para serem adoptadas em maior escala. Atualmente, software de carteiras e gestão de chaves ainda são difíceis de serem usadas e percebidas por parte do utilizador comum, o que pode ser um fator de estrangulamento para a adopção em massa de aplicações Web3. Além disso, a adopção em larga escala só pode acontecer se a desconfiança em relação às soluções centralizadas for suficientemente elevada para justificar os “trade-off” de usabilidade.
 
+
+***
 
 ## Resumo do Capítulo
 
@@ -73,6 +79,8 @@ Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de b
 Ao contrário das aplicações centralizadas que funcionam num único computador, as aplicações descentralizadas funcionam numa rede P2P de computadores. Existem desde o advento das redes P2P. Aplicações descentralizadas não precisam necessariamente de correr em cima de uma rede blockchain.  \
 ~  \
 Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele usa as mesmas tecnologias para renderizar uma página web ou um aplicativo móvel (como HTML, CSS, Javascript), mas comunica-se com uma rede blockchain em vez de um servidor e, no caso de redes de contratos inteligentes, através dos chamados “smart contracts”. A carteira também gerencia o par de chaves público-privadas e o endereço blockchain, para fornecer uma identidade única para os nós da rede e permitir que eles interajam com a rede._
+
+***
 
 ### Referências do Capítulo & Leitura Adicional
 * Benet, Juan: “IPFS - Content Addressed, Versioned, P2P File System (DRAFT 3),” retrieved, Sept 10, 2018: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
@@ -104,6 +112,8 @@ Uma aplicação descentralizada é um cliente blockchain chamado "wallet". Ele u
 * Storj: https://storj.io
 * Swarm: https://swarm-guide.readthedocs.io/en/latest/
 
+
+***
 
 ### Notas de rodapé
 
