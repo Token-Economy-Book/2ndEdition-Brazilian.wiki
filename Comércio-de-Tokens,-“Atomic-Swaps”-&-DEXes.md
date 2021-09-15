@@ -26,6 +26,9 @@ Os swaps atômicos requerem que (i) ambas as partes do swap descarregem as ledge
 
 Apesar dos swaps atômicos permitirem a troca de tokens P2P, eles não resolvem o problema da coincidência de vontades. Eles só serão úteis para pessoas que conhecem outras pessoas dispostas a comprar a quantidade exata de tokens que se quer vender exatamente ao mesmo tempo em que se quer vendê-las. A probabilidade de isto acontecer para investidores  não institucionais é muito baixa. As exchanges descentralizadas que usam swaps atômicos poderiam resolver ambos os problemas.
 
+***
+![Atomic Swaps](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/24_AtomicSwaps%20(PT).png)
+***
 
 ## Exchanges Descentralizadas 
 
