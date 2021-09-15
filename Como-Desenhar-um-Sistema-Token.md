@@ -13,7 +13,9 @@ Enquanto a comunidade de "engenharia de token" aponta para a necessidade de prá
 Parece haver um consenso crescente da necessidade de usar o termo "engenharia" no sentido mais amplo, quando se projeta um sistema de token. A Web3 com suas ledgers distribuídas e contratos inteligentes fornece uma camada de governança e uma camada econômica para a Internet. Se algo der errado, os danos colaterais são elevados, como vimos com os ataques exploratórios à "TheDAO" em 2016 ou aos contratos multi-assinatura "Parity" em 2017, que resultou em milhões de Euros drenados de um ou mais contratos inteligentes, ou os mais recentes DeFi Hacks de 2020. Portanto, sugiro que façamos uma distinção explícita entre os aspectos de "engenharia técnica", "engenharia jurídica", "engenharia econômica" e "engenharia ética" de um token. 
 
 
-![alt_text](images/image1.png "image_tooltip")
+***
+![Token Engineering](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/28_TokenEngineering%20(PT).png)
+***
 
 
 ## Engenharia Técnica
@@ -35,7 +37,9 @@ Os "tokens de aplicação" são geridos por uma ledger distribuída subjacente e
 > **<span style="text-decoration:underline;">Standards</span>**: O processo de engenharia técnica pode escolher a partir de uma lista crescente de padrões de contratos tokenizados. Os padrões token usados dependem das propriedades que um token deve ter (privacidade, fungibilidade, transferibilidade, data de expiração), e as propriedades dependem da finalidade do token, levando em conta todas as restrições econômicas, legais ou éticas.
 
 
-![alt_text](images/image2.png "image_tooltip")
+***
+![Token Engineering Aspects](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/27_TokenEngineeringAspects%20(PT).png)
+***
 
 
 
