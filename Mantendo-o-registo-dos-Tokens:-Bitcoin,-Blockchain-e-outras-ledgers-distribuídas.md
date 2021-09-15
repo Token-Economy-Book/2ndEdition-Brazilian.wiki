@@ -18,8 +18,9 @@ O conceito de "blocos em cadeia" foi introduzido no “_White Paper_” da Bitco
 
 **<span style="text-decoration:underline;">Estado Universal</span>**: cada computador na rede gere a sua própria cópia do livro, idêntica a todas as outras cópias distribuídas pelos restantes nós (computadores), que atua como um conjunto universal de dados em toda a rede, garantindo que cada token é transferido apenas uma vez num determinado momento. A ledger representa, portanto, o estado universal da rede, com que todos os nós na rede concordam. Como analogia, ela será como um notário digital com um “_timestamp_” publicamente verificável.
 
-![alt_text](images/image1.png "image_tooltip")
-
+***
+![Why is it called Blockchain](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/01_WhyIsItCalledBlockchain%20(PT).png)
+***
 
 **<span style="text-decoration:underline;">Transações Bitcoin</span>**: ao usar a rede Bitcoin, em vez de termos uma unidade central (como um banco) a validar as transações financeiras, todos os computadores na rede (nós) verificam as suas cópias do livro-razão para a validade da transação, e confirmam coletivamente as transações por maioria de consenso. Nenhum utilizador é mais confiável do que qualquer outro. Em vez de haver um único terceiro confiável a validar as transações através de seus servidores (voto único), uma rede P2P de computadores executando o protocolo blockchain, valida as transações por consenso (votação por maioria).
 
@@ -33,8 +34,9 @@ O conceito de "blocos em cadeia" foi introduzido no “_White Paper_” da Bitco
 
 **<span style="text-decoration:underline;">Prestação de contas & Governança</span>**: as redes Blockchain também podem ser descritas como sistemas de contabilidade distribuídos, ou sistemas de governança supranacional, públicas e transparentes. À falta de uma entidade central de governação, eles fornecem uma camada de governança para a Internet. Todos os participantes da rede têm acesso igual aos mesmos dados em (quase) tempo real. As transações são geridas coletivamente, transparentes para todos os atores e podem ser rastreadas até à sua origem.
 
-
-![alt_text](images/image2.png "image_tooltip")
+***
+![Like Spreadsheet Cloud & Behind The Blockchain Protocol](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/17_LikeSpreadsheetCloud_BehindTheBlockchainProtocol%20(PT).png)
+***
 
 **<span style="text-decoration:underline;">Decentralized & Autonomous Organization (DAO)</span>**: Todos os registos são geridos de forma coletiva por nós autónomos da rede, sendo por isso também anunciada uma nova forma de infraestrutura organizacional, muitas vezes referida como Organização Autónoma Descentralizada (leia mais: Parte 2 - Economia Institucional e Governança do DAO; Parte 4: Tokens Orientados a um Propósito)
 
@@ -49,7 +51,9 @@ Pela primeira vez na história da computação distribuída, o protocolo Bitcoin
 
 No entanto, a segurança depende da resiliência dos pressupostos sobre a forma como os intervenientes na rede reagirão aos incentivos econômicos. A forma como as pessoas reagem aos incentivos tem sido há muito um campo de estudo em Economia. A criptoeconomia tem então muito em comum com o chamado design de mecanismos, um campo da economia relacionado com a teoria dos jogos. A teoria dos jogos analisa interações estratégicas, que são referidas como jogos. Ela tenta entender as melhores estratégias para cada jogador num ambiente em que ambos os jogadores tentam maximizar o melhor resultado para si mesmos. O design do mecanismo define resultados desejáveis e trabalha para trás para criar um jogo que incentiva os jogadores em direção a esse resultado desejado. A criptoeconomia enquanto interdisciplinar, é uma disciplina que foi predominantemente desenvolvida na comunidade da ciência da computação. Parece que ainda há muito espaço para incorporar métodos de várias disciplinas económicas, e outras disciplinas (mais no próximo capítulo e na Parte 4 - Tokens Orientados a um Propósito).
 
-![alt_text](images/image3.png "image_tooltip")
+***
+![Why is it expensive to manipulate blockchain network transactions](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/02_WhyExpensiveToManipulateNetworktrans%20(PT).png)
+***
 
 A "prova de trabalho" (PoW) é o mecanismo de consenso utilizado na rede Bitcoin e em redes Blockchain similares para garantir que uma transação de um “token” enviada através da rede seja válida. O mecanismo baseia-se no pressuposto de que todos os nós da rede podem ser potencialmente corruptos, e que o mínimo denominador comum é o dinheiro. A prova de trabalho é projetada de forma que (i) se você aplicar dinheiro e jogar pelas regras, você pode ganhar tokens de rede; (ii) não compensa enganar o sistema, uma vez que a mineração requer hardware especialmente desenhado para cálculos computacionais de força bruta e que consome grandes quantidades de energia.
 
@@ -61,8 +65,9 @@ Encontrar o valor correto do hash requer algum trabalho, na forma do tempo de pr
 
 A "dificuldade" de encontrar esse valor de hash, e portanto criar um bloco, é ajustável com o tempo para manter o tempo entre blocos de 10 minutos [^2] relativamente constante. Ela é ajustada periodicamente em função de quanto “hash power” (potência de hash) tem sido empregada pela rede de mineradores. Se os blocos forem criados em menos do que 10 minutos, a dificuldade aumenta. Da mesma forma, se os blocos demorarem mais de 10 minutos para serem criados, a dificuldade diminui. A dificuldade também aumenta com o nível de competição - o número de outros computadores que competem para validar um bloco.
 
-![alt_text](images/image4.png "image_tooltip")
-
+***
+![Why is the ledger tamper resistant?](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/14b_WhyIsLedgerTamperResistant%20(PT).png)
+***
 
 
 ## Network Nodes (Nós de rede) 
@@ -87,7 +92,6 @@ Os websites abaixo fornecem informação em tempo real sobre quanto custa atualm
 > Ferramenta online para verificar quanto custaria atacar a rede Bitcoin: 
 > [https://gobitcoin.io/tools/cost-51-attack/](https://gobitcoin.io/tools/cost-51-attack/)
 
-
 > Ferramenta online para verificar quanto custaria atacar diferentes redes blockchain:
 > [https://www.crypto51.app/](https://www.crypto51.app/)
 
@@ -96,7 +100,9 @@ Um ataque de 51%  bem sucedido poderia ter o seguinte impacto: permitiria (i) al
 O que um ataque de 51% não pode fazer é alterar transações existentes ou transações falsas, como por exemplo: (i) alterar a quantia enviada numa transação existente; (ii) alterar o destinatário de uma transação existente; ou (iii) enviar os tokens de alguém sem a sua aprovação. Isto porque todas as transações precisam ser assinadas com a chave privada do proprietário do token, que não pode ser revelada por acordo da maioria da rede. Alterar um detalhe numa transação existente tornaria a ledger "ilegítima", pois uma transação sem assinatura válida estaria contida nela. Estes tipos de manipulação só podem ser conseguidos através de força bruta computacional de adivinhação das chaves privadas de um ator da rede. Alternativamente, pode-se também quebrar o algoritmo criptográfico (SHA) para atacar a rede, razão pela qual é essencial usar algoritmos criptográficos que tenham sido devidamente testados (leia mais: Parte 1 - Segurança do Token: Criptografia).
 
 
-![alt_text](images/image5.png "image_tooltip")
+***
+![How Blocks Of Transactions Are Chained](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/14a_HowBlocksOfTransactionsAreChained(PT).png)
+***
 
 
 
@@ -134,7 +140,9 @@ As redes públicas utilizam mecanismos criptoeconômicos (confiança por matemá
 Protocolos blockchain e ledgers distribuídas similares operam em cima da Internet e podem ser materializados  em vários componentes: (i) rede física: representada por uma rede P2P de computadores que executam o mesmo protocolo; (ii) protocolo: define as regras da rede e fá-las cumprir por consenso[^6] de todos os nós da rede. Isto inclui incentivos econômicos vinculados ao token nativo; (iii) ledger: gestão de todos os ativos na forma de um livro-razão compartilhado e público de todas as transações desde o bloco de génese até hoje; (iv) identificação e endereçamento: os ativos pertencem a identidades que precisam ser tratadas para que possamos transferir ativos de um para o outro. Estas identidades podem ser mais ou menos anónimas, dependendo dos tipos de algoritmos criptográficos utilizados; no caso das redes de contratos inteligentes como o Ethereum os (v) contratos inteligentes gerem as relações dos atores envolvidos, e representam a lógica de negócio ou de governança.
 
 
-![alt_text](images/image6.png "image_tooltip")
+***
+![Blockchain Concept](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/11_BlockchainConcept%20(PT).png)
+***
 
 
 ## Mecanismos Alternativos de Consenso para a PoW
@@ -163,7 +171,9 @@ A rede “[Peercoin](https://peercoin.net/)” foi o primeiro projeto a introduz
 
 Explicar em detalhe cada um dos mecanismos de consenso referidos acima está para além do âmbito deste livro e exigiria uma ou várias publicações dedicadas. A literatura sobre estes protocolos no contexto de ledgers distribuídas ainda é escassa, mas está em crescimento. No entanto, muitos destes protocolos ainda se encontram numa fase conceptual, sem documentação adequada. Em muitos casos são implementados por um único projeto, por vezes sem serem devidamente pesquisados, ou sem terem sido submetidos ao processo académico de revisão pelos seus pares.
 
-![alt_text](images/image7.png "image_tooltip")
+***
+![Public Ledgers vs. Private Ledgers](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/12_PublicPrivateLedgers%20(PT).png)
+***
 
 
 ## Com Token… ou sem?
