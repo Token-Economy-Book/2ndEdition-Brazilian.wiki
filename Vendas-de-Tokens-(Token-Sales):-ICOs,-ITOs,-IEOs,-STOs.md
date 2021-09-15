@@ -6,8 +6,9 @@ Antes de lançar uma venda de tokens, os seus promotores apresentavam o chamado 
 
 É importante salientar que a blockchain Bitcoin nunca teve uma venda antecipada de tokens e que os tokens Bitcoin são continuamente cunhados cada vez que um bloco de transações é criado (leia mais: Parte 1 - Bitcoin, Blockchain, & outros DLTs, Parte 4 - Tokens Com Propósito). Ao contrário dos tokens blockchain nativos que são emitidos via Proof-of-Work, e que incentivam contribuições individuais à rede para mantê-la segura, as vendas de tokens introduziram um mecanismo estático para emissão de tokens contra um fee financeiro direto, antes do projeto se tornar operacional. Os tokens seriam criados apenas uma vez, antes do lançamento do projeto, e emitidos para os investidores. Em tal configuração, uma certa parte da oferta de tokens, ou mesmo toda a oferta de tokens, é emitida antes do lançamento do projeto, e em muitos casos, mesmo antes de qualquer código ser escrito.
 
-
-![alt_text](images/image1.png "image_tooltip")
+***
+![History of Token Sales](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/25_HistoryOfTokens%20(PT).png)
+***
 
 ## História da Venda de Tokens
 
@@ -29,8 +30,9 @@ Independentemente dos sentimentos atuais do mercado, as vendas de tokens tornara
 
 À medida que os mercados se consolidavam e os reguladores se aproximavam, as vendas de tokens começaram a se diferenciar entre os tipos de tokens que emitiam. As ofertas de tokens de títulos (STO – Security Token Offering) são ofertas que emitem tokens classificados como títulos. Os tokens de títulos são uma nova e interessante classe de tokens que oferecem uma lógica de negócio integrada e em conformidade com os requisitos regulamentares, tais como Know Your Customer (KYC) e Anti-Money Laundering (AML). A capacidade de fracionar facilmente a propriedade de um token de títulos permite novos níveis de investimentos fracionários seguros, o que permitirá novos e mais personalizados tipos de ativos e derivados. Qualquer investidor não institucional pode ter uma carteira de investimentos de qualidade, que até agora só era acessível a empresas de private equity. Órgãos reguladores de diversos países já fizeram declarações ou aprovaram regulamentações, e muitos outros países estão a segui-los. Além disso, assistimos ao surgimento de uma gama de prestadores de serviços especializados em tokens de segurança, desde advogados a consultores de investimento, seguradoras e serviços de custódia. A regulamentação explícita dos tokens de segurança pode proporcionar mais certeza não apenas para os investidores (proteção ao investidor), mas também para os empresários, que por muito tempo tiveram que lidar com contas bancárias congeladas e receio de litígios, devido à incerteza de um projeto ou token ter violado ou não algum tipo de regulamentação (leia mais: Parte 4 - Tokens de Ativos & Propriedade Fracionária).
 
-
-![alt_text](images/image2.png "image_tooltip")
+***
+![P2P Token Sales](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/20_P2PToken%20Sales%20(PT).png)
+***
 
 ## Tipos de Vendas de Tokens 
 
