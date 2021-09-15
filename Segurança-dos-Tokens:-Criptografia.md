@@ -16,7 +16,9 @@ Embora as primeiras tentativas de criptografar a comunicação eletrónica tenha
 
 A rede Bitcoin utiliza fundamentalmente hashes em combinação com assinaturas digitais para proteger a integridade dos dados que fluem através da rede utilizando criptografia de chave pública. Além disso, os hashes são utilizados no contexto do protocolo de consenso "_Proof-of-Work_". A Bitcoin usa criptografia de chave pública, e mais especificamente, criptografia de curva elíptica. Por favor note que, redes alternativas de Blockchain e outros sistemas de ledger distribuídos podem usar ferramentas criptográficas alternativas às descritas abaixo. Algumas redes Blockchain, por exemplo, utilizam criptografia mais orientada à preservação da privacidade, como "[Zcash](https://z.cash/)" (_Zero-Knowledge-Proof_)[^2] e "[Monero](https://getmonero.org/)" (_Ring Signatures_)[^3] . A própria comunidade Bitcoin está atualmente à procura de esquemas alternativos de assinatura criptográfica que sejam mais preservadores da privacidade e mais escaláveis, por exemplo, com "_Mimblewimble_" (leia mais: Parte 3 - Tokens de Privacidade).
 
-![alt_text](images/image1.png "image_tooltip")
+***
+![Symmetric Cryptography vs. Assymmetric Cryptography](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/06_Symmetric_Assymmetric_Cryptography%20(PT).png)
+***
 
 
 ## Criptografia de Chave Pública
@@ -67,10 +69,12 @@ Quando lançada pela primeira vez, uma carteira Bitcoin gera um par de chaves co
 
 As assinaturas digitais na rede Bitcoin e em redes Blockchain similares são realizadas através de um software de carteira. Similar a uma assinatura manuscrita, uma assinatura digital é usada para verificar que você é quem você diz ser. Implementadas corretamente, são mais difíceis de forjar do que assinaturas manuscritas. As assinaturas digitais são utilizadas há décadas, principalmente no contexto de transações financeiras, licenças de software ou software de gestão de contratos. Em redes Blockchain, as assinaturas digitais são usadas para a autenticação (prova de que o remetente dos tokens é, de fato, o remetente) e integridade da transação (ou seja, a quantidade de tokens enviados). A chave privada é usada para assinar transações de tokens. A chave pública é utilizada pelos nós de validação na rede para verificar a assinatura. Desta forma, uma carteira não pode fingir ser outra carteira. Isto também é referido como "não-repúdio". Praticamente falando, isto significa que outra pessoa não pode fingir que controla a sua carteira, a menos que tenha a sua chave privada. 
 
-![alt_text](images/image2.png "image_tooltip")
+***
+![Generation of keys and adresses](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/04_GenerationKeysAdresses_alt%20(PT).png)
+***
 
 
-Tipos de Carteiras & Gestão de Chaves
+## Tipos de Carteiras & Gestão de Chaves
 
 A chave privada deve ser sempre mantida em segredo e não deve ser compartilhada com outras pessoas, a menos que você queira dar-lhes acesso deliberado aos seus tokens. Devido ao processo em duas etapas de obtenção da chave pública a partir da chave privada e do endereço a partir da chave pública, basta fazer uma cópia de segurança da chave privada; tudo o resto pode ser derivado da chave privada com o algoritmo criptográfico utilizado na rede. Se perder o acesso à sua carteira, sem ter uma cópia de segurança da sua frase[^6] ou da sua chave privada, perderá o acesso aos seus tokens. Os seus tokens ainda existirão na rede, mas passará a não ter acesso aos mesmos.
 
@@ -89,7 +93,9 @@ Uma solução mais autónoma para o problema da perda das suas chaves privadas p
 Assinaturas em anel, assinaturas coletivas e "_Shamir's Secret Sharing_"[^7] são exemplos de algoritmos criptográficos alternativos que precisam ser habilitados pelas redes Blockchain e suportados pelo software de carteira para permitir a co-assinatura de transações. As co-assinaturas são uma característica importante que permite transferir a custódia dos seus tokens para outra pessoa (um banco ou uma Exchange que gere os seus tokens), gestão coletiva de ativos (em casos de propriedade coletiva do mesmo ativo ou gestão coletiva como no caso de um DAO, Organização Autónoma Descentralizada), ou recuperação de chave social. Os Capítulos 3 e 4 deste livro aprofundarão os aspectos da gestão de tokens e casos de uso de tokens, onde o papel das carteiras se tornará mais tangível.
 
 
-![alt_text](images/image3.png "image_tooltip")
+***
+![DigitalSignatures BlockchainWallets](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/03_DigitalSignatures_BlockchainWallets%20(PT).png)
+***
 
 
 ## O Envio dos Tokens
