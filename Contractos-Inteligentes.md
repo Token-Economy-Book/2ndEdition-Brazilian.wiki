@@ -15,8 +15,9 @@ O próprio termo "contrato inteligente" é um pouco infeliz, uma vez que os cont
 
 Além disso, a segurança contratual inteligente é ainda uma questão que precisa de ser resolvida a um nível técnico. É necessário implementar cláusulas contratuais mais sofisticadas para tornar os contratos inteligentes em conformidade com os contratos legais, incluindo mecanismos descentralizados de resolução de litígios. Embora tais desenvolvimentos possam levar mais tempo a amadurecer, algumas soluções interessantes de resolução de disputas já estão em desenvolvimento, cujos exemplos são "[Kleros](https://kleros.io/)," "[Openlaw](https://openlaw.io/)," ou "[Jur](https://jur.io/)". Veremos provavelmente uma fusão de contratos legais e contratos inteligentes a emergir nos próximos anos. Na altura da redação deste livro, as melhores práticas ainda são raras e exigirão um processo de aprendizagem coletiva. A tecnologia ainda é incipiente, e as normas legais precisam de ser adoptadas. 
 
-
-![alt_text](images/image1.png "image_tooltip")
+***
+![Smart Contracts](https://github.com/sherminvo/TokenEconomyBook/blob/main/imgs/05_SmartContracts.png) 
+***
 
 
 ## Casos Práticos na Indústria
@@ -76,9 +77,11 @@ Se duas pessoas, digamos Alice e Bob, não se conhecem e não se confiam entre s
 
 * Alice pode agora recolher o carro na garagem especificada, protegida por uma fechadura inteligente ligada à blockchain e gerida pelo contrato inteligente que tanto Bob como Alice utilizam. Ela pode abrir a garagem com a sua chave privada, que a identifica como a legítima proprietária do carro. O carro é dela, está registado em seu nome e tem seguro._
 
-![alt_text](images/image2.png "image_tooltip")
-
-![alt_text](images/image3.png "image_tooltip")
+***
+![Buying a second hand car in the Web2](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/07_BuyingCarWeb2%20(PT).png) 
+***
+![Buying a second hand car in the Web3](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/08_BuyingCarWeb3%20(PT).png) 
+***
 
 Utilizando contratos inteligentes, podemos agora evitar a interferência manual de certas instituições como as autoridades automóveis, companhias de seguros, e em alguns países também notários, isto no dia em que os enquadramentos regulamentares o permitirem. Cada computador que execute o protocolo da blockchain será capaz de verificar se alguém é ou não o legítimo proprietário de um automóvel. Roubar carros não será tão fácil como hoje, uma vez que os carros que estejam equipados com chaves digitais utilizarão contratos inteligentes para controlo de acesso. Certos processos automatizados exigirão também a convergência de contratos inteligentes com alimentação de dados a partir de software e hardware externos, como seria o caso de fotografias tiradas na garagem para monitorizar o estado do carro. Como proprietário do carro, poderá ainda utilizar contratos inteligentes para autorizar outras pessoas a conduzir o seu carro, registando a sua identidade na blockchain juntamente com o contrato inteligente do seu carro. 
 
@@ -101,6 +104,8 @@ Szabo visionou um emaranhado de diferentes campos científicos a fim de formaliz
 
 Desde o advento do projeto Ethereum, o termo "contrato inteligente" tem experimentado um renascimento. Ethereum dissociou o conceito de programação de contratos inteligentes da blockchain subjacente ao processamento dos acordos. Ao contrário da Bitcoin, o protocolo Ethereum visa proporcionar uma infraestrutura de economia de custos onde se pode criar qualquer tipo de contrato inteligente com apenas algumas linhas de código. Ethereum inspirou muitos mais projetos a trabalhar em redes de cadeias de blockchain de contratos inteligentes semelhantes, tais como "[EOS](https://eos.io/)," "[Cardano](https://www.cardano.org/en/home/)," ou "[Waves](https://wavesplatform.com/)," todos eles com diferentes graus de maturidade técnica, escalabilidade, segurança de rede e frequentemente utilizam diferentes linguagens na elaboração de contratos inteligentes.
 
+
+***
 
 ## Resumo do Capítulo
 
