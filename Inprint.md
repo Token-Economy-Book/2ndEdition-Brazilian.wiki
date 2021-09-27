@@ -1,4 +1,4 @@
-Economia dos Tokens: Como a Web3 está reinventando a Internet e as relações entre os agentes económicos, Edição Portuguesa, julho de 2021. Traduzido de “Token Economy: How the Web3 reinvents the Internet,” Segunda Edição: junho de 2020. A primeira edição foi publicada pela BlokchcianHub Berlin em junho de 2019 sob o título "Token Economy: How Blockchain & Smart contracts revolutionize the Economy" e teve duas edições alteradas.
+Economia dos Tokens: Como a Web3 está reinventando a Internet e as relações entre os agentes económicos, Edição Brasileira, julho de 2021. Traduzido de “Token Economy: How the Web3 reinvents the Internet,” Segunda Edição: junho de 2020. A primeira edição foi publicada pela BlokchcianHub Berlin em junho de 2019 sob o título "Token Economy: How Blockchain & Smart contracts revolutionize the Economy" e teve duas edições alteradas.
 
 * Autora: Shermin Voshmgir 
 * Editora: Token Kitchen  
