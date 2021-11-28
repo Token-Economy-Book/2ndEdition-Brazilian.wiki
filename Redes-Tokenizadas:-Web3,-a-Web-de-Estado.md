@@ -13,9 +13,9 @@ Enquanto a Web2 era uma revolução de front-end, a Web3 é uma revolução de b
 
 
 ***
-![History of the Web](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/13_HistroyOfWeb_PT.png) 
+![History of the Web](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/13_HistroyOfWeb_PT.jpg) 
 ***
-![Centralized vs. Distributed](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed_PT.png)
+![Centralized vs. Distributed](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/10_ClientServer_DataMon_DataDemocracy_CentralizedvsDistributed_PT.jpg)
 ***
 
 
@@ -48,7 +48,7 @@ Pese embora as arquiteturas descentralizadas serem mais resistentes do que seus 
 
 ***
 
-![Web2 vs Web3](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/15_Web2vsWeb3_PT.png)
+![Web2 vs Web3](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/15_Web2vsWeb3_PT.jpg)
 
 ***
 
