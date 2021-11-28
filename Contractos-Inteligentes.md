@@ -16,7 +16,7 @@ O próprio termo "contrato inteligente" é um pouco infeliz, uma vez que os cont
 Além disso, a segurança contratual inteligente é ainda uma questão que precisa de ser resolvida a um nível técnico. É necessário implementar cláusulas contratuais mais sofisticadas para tornar os contratos inteligentes em conformidade com os contratos legais, incluindo mecanismos descentralizados de resolução de litígios. Embora tais desenvolvimentos possam levar mais tempo a amadurecer, algumas soluções interessantes de resolução de disputas já estão em desenvolvimento, cujos exemplos são "[Kleros](https://kleros.io/)," "[Openlaw](https://openlaw.io/)," ou "[Jur](https://jur.io/)". Veremos provavelmente uma fusão de contratos legais e contratos inteligentes a emergir nos próximos anos. Na altura da redação deste livro, as melhores práticas ainda são raras e exigirão um processo de aprendizagem coletiva. A tecnologia ainda é incipiente, e as normas legais precisam de ser adoptadas. 
 
 ***
-![Smart Contracts](https://github.com/sherminvo/TokenEconomyBook/blob/main/imgs/05_SmartContracts.png) 
+![Smart Contracts](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/05_SmartContracts_PT.jpg) 
 ***
 
 
@@ -78,9 +78,9 @@ Se duas pessoas, digamos Alice e Bob, não se conhecem e não se confiam entre s
 * Alice pode agora recolher o carro na garagem especificada, protegida por uma fechadura inteligente ligada à blockchain e gerida pelo contrato inteligente que tanto Bob como Alice utilizam. Ela pode abrir a garagem com a sua chave privada, que a identifica como a legítima proprietária do carro. O carro é dela, está registado em seu nome e tem seguro._
 
 ***
-![Buying a second hand car in the Web2](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/07_BuyingCarWeb2%20(PT).png) 
+![Buying a second hand car in the Web2](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/07_BuyingCarWeb2_PT.jpg) 
 ***
-![Buying a second hand car in the Web3](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/08_BuyingCarWeb3%20(PT).png) 
+![Buying a second hand car in the Web3](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/08_BuyingCarWeb3_PT.jpg) 
 ***
 
 Utilizando contratos inteligentes, podemos agora evitar a interferência manual de certas instituições como as autoridades automóveis, companhias de seguros, e em alguns países também notários, isto no dia em que os enquadramentos regulamentares o permitirem. Cada computador que execute o protocolo da blockchain será capaz de verificar se alguém é ou não o legítimo proprietário de um automóvel. Roubar carros não será tão fácil como hoje, uma vez que os carros que estejam equipados com chaves digitais utilizarão contratos inteligentes para controlo de acesso. Certos processos automatizados exigirão também a convergência de contratos inteligentes com alimentação de dados a partir de software e hardware externos, como seria o caso de fotografias tiradas na garagem para monitorizar o estado do carro. Como proprietário do carro, poderá ainda utilizar contratos inteligentes para autorizar outras pessoas a conduzir o seu carro, registando a sua identidade na blockchain juntamente com o contrato inteligente do seu carro. 
