@@ -19,7 +19,7 @@ O conceito de "blocos em cadeia" foi introduzido no “_White Paper_” da Bitco
 **<span style="text-decoration:underline;">Estado Universal</span>**: cada computador na rede gere a sua própria cópia do livro, idêntica a todas as outras cópias distribuídas pelos restantes nós (computadores), que atua como um conjunto universal de dados em toda a rede, garantindo que cada token é transferido apenas uma vez num determinado momento. A ledger representa, portanto, o estado universal da rede, com que todos os nós na rede concordam. Como analogia, ela será como um notário digital com um “_timestamp_” publicamente verificável.
 
 ***
-![Why is it called Blockchain](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/01_WhyIsItCalledBlockchain%20(PT).png)
+![Why is it called Blockchain](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/01_WhyIsItCalledBlockchain_PT.jpg)
 ***
 
 **<span style="text-decoration:underline;">Transações Bitcoin</span>**: ao usar a rede Bitcoin, em vez de termos uma unidade central (como um banco) a validar as transações financeiras, todos os computadores na rede (nós) verificam as suas cópias do livro-razão para a validade da transação, e confirmam coletivamente as transações por maioria de consenso. Nenhum utilizador é mais confiável do que qualquer outro. Em vez de haver um único terceiro confiável a validar as transações através de seus servidores (voto único), uma rede P2P de computadores executando o protocolo blockchain, valida as transações por consenso (votação por maioria).
@@ -35,7 +35,7 @@ O conceito de "blocos em cadeia" foi introduzido no “_White Paper_” da Bitco
 **<span style="text-decoration:underline;">Prestação de contas & Governança</span>**: as redes Blockchain também podem ser descritas como sistemas de contabilidade distribuídos, ou sistemas de governança supranacional, públicas e transparentes. À falta de uma entidade central de governação, eles fornecem uma camada de governança para a Internet. Todos os participantes da rede têm acesso igual aos mesmos dados em (quase) tempo real. As transações são geridas coletivamente, transparentes para todos os atores e podem ser rastreadas até à sua origem.
 
 ***
-![Like Spreadsheet Cloud & Behind The Blockchain Protocol](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/17_LikeSpreadsheetCloud_BehindTheBlockchainProtocol%20(PT).png)
+![Like Spreadsheet Cloud & Behind The Blockchain Protocol](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/17_LikeSpreadsheetCloud_BehindTheBlockchainProtocol_PT.jpg)
 ***
 
 **<span style="text-decoration:underline;">Decentralized & Autonomous Organization (DAO)</span>**: Todos os registos são geridos de forma coletiva por nós autónomos da rede, sendo por isso também anunciada uma nova forma de infraestrutura organizacional, muitas vezes referida como Organização Autónoma Descentralizada (leia mais: Parte 2 - Economia Institucional e Governança do DAO; Parte 4: Tokens Orientados a um Propósito)
@@ -52,7 +52,7 @@ Pela primeira vez na história da computação distribuída, o protocolo Bitcoin
 No entanto, a segurança depende da resiliência dos pressupostos sobre a forma como os intervenientes na rede reagirão aos incentivos econômicos. A forma como as pessoas reagem aos incentivos tem sido há muito um campo de estudo em Economia. A criptoeconomia tem então muito em comum com o chamado design de mecanismos, um campo da economia relacionado com a teoria dos jogos. A teoria dos jogos analisa interações estratégicas, que são referidas como jogos. Ela tenta entender as melhores estratégias para cada jogador num ambiente em que ambos os jogadores tentam maximizar o melhor resultado para si mesmos. O design do mecanismo define resultados desejáveis e trabalha para trás para criar um jogo que incentiva os jogadores em direção a esse resultado desejado. A criptoeconomia enquanto interdisciplinar, é uma disciplina que foi predominantemente desenvolvida na comunidade da ciência da computação. Parece que ainda há muito espaço para incorporar métodos de várias disciplinas económicas, e outras disciplinas (mais no próximo capítulo e na Parte 4 - Tokens Orientados a um Propósito).
 
 ***
-![Why is it expensive to manipulate blockchain network transactions](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/02_WhyExpensiveToManipulateNetworktrans%20(PT).png)
+![Why is it expensive to manipulate blockchain network transactions](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/02_WhyExpensiveToManipulateNetworktrans_PT.jpg)
 ***
 
 A "prova de trabalho" (PoW) é o mecanismo de consenso utilizado na rede Bitcoin e em redes Blockchain similares para garantir que uma transação de um “token” enviada através da rede seja válida. O mecanismo baseia-se no pressuposto de que todos os nós da rede podem ser potencialmente corruptos, e que o mínimo denominador comum é o dinheiro. A prova de trabalho é projetada de forma que (i) se você aplicar dinheiro e jogar pelas regras, você pode ganhar tokens de rede; (ii) não compensa enganar o sistema, uma vez que a mineração requer hardware especialmente desenhado para cálculos computacionais de força bruta e que consome grandes quantidades de energia.
@@ -66,7 +66,7 @@ Encontrar o valor correto do hash requer algum trabalho, na forma do tempo de pr
 A "dificuldade" de encontrar esse valor de hash, e portanto criar um bloco, é ajustável com o tempo para manter o tempo entre blocos de 10 minutos [^2] relativamente constante. Ela é ajustada periodicamente em função de quanto “hash power” (potência de hash) tem sido empregada pela rede de mineradores. Se os blocos forem criados em menos do que 10 minutos, a dificuldade aumenta. Da mesma forma, se os blocos demorarem mais de 10 minutos para serem criados, a dificuldade diminui. A dificuldade também aumenta com o nível de competição - o número de outros computadores que competem para validar um bloco.
 
 ***
-![Why is the ledger tamper resistant?](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/14b_WhyIsLedgerTamperResistant%20(PT).png)
+![Why is the ledger tamper resistant?](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/14b_WhyIsLedgerTamperResistant_PT.jpg)
 ***
 
 
@@ -101,7 +101,7 @@ O que um ataque de 51% não pode fazer é alterar transações existentes ou tra
 
 
 ***
-![How Blocks Of Transactions Are Chained](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/14a_HowBlocksOfTransactionsAreChained(PT).png)
+![How Blocks Of Transactions Are Chained](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/14a_HowBlocksOfTransactionsAreChained_PT.jpg)
 ***
 
 
@@ -141,7 +141,7 @@ Protocolos blockchain e ledgers distribuídas similares operam em cima da Intern
 
 
 ***
-![Blockchain Concept](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/11_BlockchainConcept%20(PT).png)
+![Blockchain Concept](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/11_BlockchainConcept_PT.jpg)
 ***
 
 
@@ -172,7 +172,7 @@ A rede “[Peercoin](https://peercoin.net/)” foi o primeiro projeto a introduz
 Explicar em detalhe cada um dos mecanismos de consenso referidos acima está para além do âmbito deste livro e exigiria uma ou várias publicações dedicadas. A literatura sobre estes protocolos no contexto de ledgers distribuídas ainda é escassa, mas está em crescimento. No entanto, muitos destes protocolos ainda se encontram numa fase conceptual, sem documentação adequada. Em muitos casos são implementados por um único projeto, por vezes sem serem devidamente pesquisados, ou sem terem sido submetidos ao processo académico de revisão pelos seus pares.
 
 ***
-![Public Ledgers vs. Private Ledgers](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/12_PublicPrivateLedgers%20(PT).png)
+![Public Ledgers vs. Private Ledgers](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/12_PublicPrivateLedgers_PT.jpg)
 ***
 
 
