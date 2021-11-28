@@ -17,7 +17,7 @@ Embora as primeiras tentativas de criptografar a comunicação eletrónica tenha
 A rede Bitcoin utiliza fundamentalmente hashes em combinação com assinaturas digitais para proteger a integridade dos dados que fluem através da rede utilizando criptografia de chave pública. Além disso, os hashes são utilizados no contexto do protocolo de consenso "_Proof-of-Work_". A Bitcoin usa criptografia de chave pública, e mais especificamente, criptografia de curva elíptica. Por favor note que, redes alternativas de Blockchain e outros sistemas de ledger distribuídos podem usar ferramentas criptográficas alternativas às descritas abaixo. Algumas redes Blockchain, por exemplo, utilizam criptografia mais orientada à preservação da privacidade, como "[Zcash](https://z.cash/)" (_Zero-Knowledge-Proof_)[^2] e "[Monero](https://getmonero.org/)" (_Ring Signatures_)[^3] . A própria comunidade Bitcoin está atualmente à procura de esquemas alternativos de assinatura criptográfica que sejam mais preservadores da privacidade e mais escaláveis, por exemplo, com "_Mimblewimble_" (leia mais: Parte 3 - Tokens de Privacidade).
 
 ***
-![Symmetric Cryptography vs. Assymmetric Cryptography](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/06_Symmetric_Assymmetric_Cryptography%20(PT).png)
+![Symmetric Cryptography vs. Assymmetric Cryptography](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/06_Symmetric_Assymmetric_Cryptography_PT.jpg)
 ***
 
 
@@ -70,7 +70,7 @@ Quando lançada pela primeira vez, uma carteira Bitcoin gera um par de chaves co
 As assinaturas digitais na rede Bitcoin e em redes Blockchain similares são realizadas através de um software de carteira. Similar a uma assinatura manuscrita, uma assinatura digital é usada para verificar que você é quem você diz ser. Implementadas corretamente, são mais difíceis de forjar do que assinaturas manuscritas. As assinaturas digitais são utilizadas há décadas, principalmente no contexto de transações financeiras, licenças de software ou software de gestão de contratos. Em redes Blockchain, as assinaturas digitais são usadas para a autenticação (prova de que o remetente dos tokens é, de fato, o remetente) e integridade da transação (ou seja, a quantidade de tokens enviados). A chave privada é usada para assinar transações de tokens. A chave pública é utilizada pelos nós de validação na rede para verificar a assinatura. Desta forma, uma carteira não pode fingir ser outra carteira. Isto também é referido como "não-repúdio". Praticamente falando, isto significa que outra pessoa não pode fingir que controla a sua carteira, a menos que tenha a sua chave privada. 
 
 ***
-![Generation of keys and adresses](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/04_GenerationKeysAdresses_alt%20(PT).png)
+![Generation of keys and adresses](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/04_GenerationKeysAdresses_PT.jpg)
 ***
 
 
@@ -94,7 +94,7 @@ Assinaturas em anel, assinaturas coletivas e "_Shamir's Secret Sharing_"[^7] sã
 
 
 ***
-![DigitalSignatures BlockchainWallets](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/03_DigitalSignatures_BlockchainWallets%20(PT).png)
+![DigitalSignatures BlockchainWallets](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/03_DigitalSignatures_BlockchainWallets_PT.jpg)
 ***
 
 
