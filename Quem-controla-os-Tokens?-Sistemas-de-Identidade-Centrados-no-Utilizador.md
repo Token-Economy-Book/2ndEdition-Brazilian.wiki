@@ -54,7 +54,7 @@ Os princípios acima mencionados foram incorporados numa série de iniciativas e
 
 
 ***
-![History of Identities](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/30_HistoryOfIdentities%20(PT).png) 
+![History of Identities](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/30_HistoryOfIdentities_PT.jpg) 
 ***
 
 
@@ -75,7 +75,7 @@ A carteira é o equivalente digital a uma carteira física que, além de armazen
 **Os <span style="text-decoration:underline;">verificadores de identidade</span>** são terceiros que prestam serviços através da verificação de certos atributos relacionados com a identidade. Por exemplo, se houver um limite de idade para comprar álcool, ou para ver um filme, o verificador de identidade (a loja ou o cinema) pode validar a assinatura do governo que emitiu e atestou essa credencial. Mais, uma loja de bebidas apenas precisa validar a idade, sem ter que saber exactamente a mesma ou outros dados desnecessários para o efeito sobre o comprador, tal como onde mora ou onde nasceu.
 
 ***
-![User-Centric Identities](https://github.com/Token-Economy-Book/PortugeseTranslation/blob/main/graphics/29_UserCentricIdentities%20(PT).png) 
+![User-Centric Identities](https://github.com/Token-Economy-Book/BrazilianTranslation/blob/main/graphics/29_UserCentricIdentities_PT.jpg) 
 ***
 
 As credenciais são assinadas pelos seus emissores utilizando criptografia de chave pública. Uma vez assinadas por um emissor, as credenciais podem ser geridas pelo proprietário da identidade para fazer alegações, simplesmente usando a sua carteira. Os proprietários da identidade usam a carteira para divulgar quais os dados que  querem compartilhar com o mundo exterior. Eles decidem e controlam não só com quem querem compartilhar os seus dados, mas também quando compartilhar esses dados. Para fazer isso, eles precisam atestar à rede o seu consentimento para compartilhar dados selecionados com instituições autorizadas.
